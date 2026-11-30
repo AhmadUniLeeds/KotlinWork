@@ -2,4 +2,8 @@
 
 fun main() {
     // Write your code here
+
+    val point = Point(0.0, 0.0)
+    println(point)
+
 }
